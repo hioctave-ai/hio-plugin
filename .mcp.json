@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hio": {
+      "type": "http",
+      "url": "https://api.hio.ai/api/mcp"
+    }
+  }
+}
