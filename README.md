@@ -1,10 +1,10 @@
-# HiO plugin for Grok Build, Cursor and VS Code
+# HiO plugin for Grok Build, Cursor, VS Code and Perplexity
 
 <img src="assets/logo.png" alt="HiO" width="96" />
 
 [HiO](https://hio.ai) is a growth expert for small business teams. It reads the messages customers send on Instagram, Facebook Messenger and email, learns the business from them, drafts replies, and spots growth opportunities.
 
-This repo connects your coding agent to HiO's hosted MCP server, so you can ask about your business in plain language:
+This repo connects your coding agent or Perplexity to HiO's hosted MCP server, so you can ask about your business in plain language:
 
 - "What needs my attention in HiO today?"
 - "Show me the conversation about laser hair removal and HiO's draft."
@@ -21,6 +21,7 @@ The repo holds configuration only. It has no code, scripts, hooks or dependencie
 | Grok Build | Install **hio** from the plugin marketplace. |
 | Cursor | [Add to Cursor](https://cursor.com/install-mcp?name=hio&config=eyJ1cmwiOiJodHRwczovL2FwaS5oaW8uYWkvYXBpL21jcCJ9), or install **HiO** from the Cursor marketplace. |
 | VS Code | [Install in VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=hio&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.hio.ai%2Fapi%2Fmcp%22%7D) |
+| Perplexity | In **Plugins**, click **Add custom > Import plugin from GitHub** and paste `https://github.com/hioctave-ai/hio-plugin`. Then click **Connect** on the plugin's hio connector. |
 | Any other MCP client | Add a remote (Streamable HTTP) server with the URL `https://api.hio.ai/api/mcp`. |
 
 On first use your tool opens a browser window. Sign in to HiO, choose the business to connect, and click **Connect**.
@@ -82,10 +83,11 @@ In HiO, go to **Settings > Integrations** and open the app under **Connected**. 
 
 | File | Read by |
 |------|---------|
-| `.mcp.json` | Grok Build (and other tools that read `.mcp.json`) |
+| `.mcp.json` | Grok Build and Perplexity (and other tools that read `.mcp.json`) |
 | `mcp.json` | Cursor |
 | `.grok-plugin/plugin.json` | Grok Build plugin manifest |
 | `.cursor-plugin/plugin.json` | Cursor plugin manifest |
+| `plugin.json` | Perplexity plugin manifest |
 | `assets/logo.png` | Logo for both marketplaces |
 
 ## Support

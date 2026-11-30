@@ -1,0 +1,13 @@
+{
+  "name": "hio",
+  "version": "1.0.0",
+  "description": "HiO via the hosted HiO MCP server at api.hio.ai. Read your business's customer conversations and HiO's draft replies, search what HiO knows about the business, review the growth opportunities HiO found, and ask HiO questions. Sign in with your HiO account on first connect; no API key needed.",
+  "author": {
+    "name": "HiO",
+    "url": "https://github.com/hioctave-ai"
+  },
+  "homepage": "https://hio.ai",
+  "repository": "https://github.com/hioctave-ai/hio-plugin",
+  "license": "MIT",
+  "keywords": ["hio", "hio.ai"]
+}
