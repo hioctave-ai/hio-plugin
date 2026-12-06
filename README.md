@@ -89,6 +89,7 @@ In HiO, go to **Settings > Integrations** and open the app under **Connected**. 
 | `.cursor-plugin/plugin.json` | Cursor plugin manifest |
 | `perplexity/plugin.json`, `perplexity/mcp.json` | Perplexity plugin manifest and server |
 | `assets/logo.png` | Logo for both marketplaces |
+| `assets/icon.png`, `assets/icon.svg` | The icon HiO's MCP server names in `initialize`, shown by AI apps that add HiO as a custom connector. A navy circle on a transparent background, so it sits cleanly on light and dark lists |
 
 ## Support
 
